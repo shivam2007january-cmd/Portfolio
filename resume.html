@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shivam Singh | Resume</title>
+    <meta
+      name="description"
+      content="Resume of Shivam Singh - CSE AIML student and aspiring AI/ML engineer."
+    />
+    <style>
+      :root {
+        --bg: #f5f5f7;
+        --surface: #ffffff;
+        --text: #1d1d1f;
+        --muted: #6e6e73;
+        --line: #d2d2d7;
+        --accent: #0066cc;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
+          Roboto, Helvetica, Arial, sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.55;
+      }
+
+      .wrapper {
+        width: min(92%, 900px);
+        margin: 2rem auto;
+      }
+
+      .resume {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 2rem;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+
+      .header {
+        display: grid;
+        gap: 0.7rem;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1rem;
+        margin-bottom: 1.4rem;
+      }
+
+      .name {
+        font-size: clamp(1.8rem, 5vw, 2.3rem);
+        letter-spacing: -0.02em;
+      }
+
+      .role {
+        color: var(--muted);
+        font-weight: 500;
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.8rem 1.2rem;
+        font-size: 0.95rem;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      section {
+        margin-top: 1.3rem;
+      }
+
+      h2 {
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        margin-bottom: 0.6rem;
+      }
+
+      .summary {
+        color: #2f2f32;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .chip {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0.35rem 0.7rem;
+        background: #fafafa;
+        font-size: 0.9rem;
+      }
+
+      .item {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 0.9rem;
+        background: #fcfcfd;
+      }
+
+      .item + .item {
+        margin-top: 0.7rem;
+      }
+
+      .meta {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-bottom: 0.35rem;
+      }
+
+      .actions {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 0.7rem;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0.5rem 0.9rem;
+        font-size: 0.9rem;
+        color: var(--text);
+        background: #fff;
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        .wrapper {
+          width: 100%;
+          margin: 0;
+        }
+
+        .resume {
+          border: none;
+          border-radius: 0;
+          padding: 0;
+        }
+
+        .actions {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <article class="resume">
+        <header class="header">
+          <h1 class="name">Shivam Singh</h1>
+          <p class="role">CSE AIML Student | Manav Rachna University</p>
+          <div class="contact">
+            <a href="mailto:shivam2007january@gmail.com">shivam2007january@gmail.com</a>
+            <a href="tel:+918700646733">+91 8700646733</a>
+            <a href="https://github.com/shivam2007january-cmd" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/shivam-singh-791177368/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </header>
+
+        <section>
+          <h2>Summary</h2>
+          <p class="summary">
+            Aspiring AI/ML engineer passionate about building intelligent systems
+            and solving real-world problems through machine learning and data science.
+            Strong in programming basics including input handling, control flow, and
+            memory management.
+          </p>
+        </section>
+
+        <section>
+          <h2>Skills</h2>
+          <div class="chips">
+            <span class="chip">C Programming</span>
+            <span class="chip">Python</span>
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">Git</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Tools</h2>
+          <div class="chips">
+            <span class="chip">Netlify</span>
+            <span class="chip">Kiro</span>
+            <span class="chip">Antigravity</span>
+            <span class="chip">Canva</span>
+            <span class="chip">Copilot</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="item">
+            <p class="meta">Current</p>
+            <h3>Manav Rachna University</h3>
+            <p>B.Tech CSE (AIML)</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Focus Areas</h2>
+          <div class="item">
+            <h3>AI/ML and Data Science</h3>
+            <p>Building practical understanding through projects and continuous study.</p>
+          </div>
+          <div class="item">
+            <h3>Programming Fundamentals</h3>
+            <p>Strengthening logic, structured problem solving, and code quality.</p>
+          </div>
+        </section>
+
+        <div class="actions">
+          <a class="btn" href="index.html">Back to Portfolio</a>
+          <button class="btn" onclick="window.print()">Print / Save as PDF</button>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>
